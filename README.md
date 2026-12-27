@@ -1,138 +1,65 @@
-<h1 align="center">Hi , I'm Muhammad Rizwan Malik <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
-<p align="center">
- <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=Software+Engineer;Frontend+React+Developer;Learning%20MERN%20Stack&center=true&width=500&height=50&font=georgia"></a>
-</p>
-<hr/>
-<h4 align="center">I’m a React Web application developer with experience in building responsive and optimized web applications using
-the latest technologies and practices in a remote environment for a year and a half. I’ve worked on a different kind
-of projects such as SPA’s, landing pages, and e-commerce while keeping the design as provided by the UI/UX team.</h4>
-<br>
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=malikrizwan177&label=Rizwan's%20Profile%20Views%20&color=dc143c&style=plastic" alt="malikrizwan177" /> </p>
+![Muhammad Rizwan Malik, Associate Software Engineer: React, Next.js, TypeScript](assets/banner.svg)
 
-## 🛠️ My Skills
+I build fast, responsive web applications, with 2 years of hands-on experience across landing pages, single-page apps and e-commerce. Based in Islamabad, Pakistan, and open to **software engineering roles** and **freelance projects**.
 
-### 👉 Programming languages
+[![Portfolio](https://img.shields.io/badge/Portfolio-5b3fa8?style=for-the-badge)](https://resume-5-nextjs.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-5b3fa8?style=for-the-badge)](https://www.linkedin.com/in/rizwan-malik-281888283/)
+[![Email](https://img.shields.io/badge/Email-5b3fa8?style=for-the-badge)](mailto:malik.rizwan177@gmail.com)
 
-<p align="left">
-  &emsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-     <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript%20-%23F7DF1E.svg?logo=javascript&logoColor=black">
-   </a>
-  &emsp;
-   <a href="https://developer.mozilla.org/en-US/docs/Glossary/TypeScript" target="_blank">
-     <img alt="JavaScript" src="https://img.shields.io/badge/TypeScript-white?logo=TypeScript&logoColor=blue&color=lightblue">
-   </a>
-  &emsp;
-   <a href="https://www.python.org" target="_blank">
-    <img alt="Python" src="https://img.shields.io/badge/Python%20-%2314354C.svg?logo=python&logoColor=white">
-  </a>
-&emsp; 
-</p>
+## Selected work
 
-### 👉 Frontend Development
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kph-landing-page.vercel.app"><img src="assets/hotel.jpg" alt="Kashmir Paradise Hotel home page"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Kashmir Paradise Hotel</h3>
+      <p>Landing page for a family hotel in Murree, in English and Urdu. Enquiries open in WhatsApp with the guest's details filled in.</p>
+      <p><code>Astro</code> <code>TypeScript</code> <code>CSS</code></p>
+      <p><a href="https://kph-landing-page.vercel.app">Live site</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://resume-5-nextjs.vercel.app"><img src="assets/portfolio.jpg" alt="Portfolio home page"></a>
+      <h3>Portfolio</h3>
+      <p>Full-stack portfolio with a contact form and a private dashboard for editing its content.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>MongoDB</code></p>
+      <p><a href="https://resume-5-nextjs.vercel.app">Live site</a> · <a href="https://github.com/malikrizwan177/resume_5_nextjs">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://e-commerce-app-1-frontend.vercel.app"><img src="assets/store.jpg" alt="E-commerce store home page"></a>
+      <h3>E-commerce Store</h3>
+      <p>Online store with a product catalogue, cart and orders, plus a separate admin panel for managing products.</p>
+      <p><code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code></p>
+      <p><a href="https://e-commerce-app-1-frontend.vercel.app">Live demo</a> · <a href="https://github.com/malikrizwan177/E-Commerce-App-1">Code</a></p>
+    </td>
+  </tr>
+</table>
 
-<p align="left"> 
-  &emsp; 
-  <a href="https://www.w3.org/html/" target="_blank"> 
-   <img alt="HTML" src="https://img.shields.io/badge/HTML5%20-%23E34F26.svg?logo=html5&logoColor=white">
-  </a>   
-  &emsp;
-  <a href="https://www.w3schools.com/css/" target="_blank">
-    <img alt="CSS" src="https://img.shields.io/badge/CSS%20-%231572B6.svg?logo=css3&logoColor=white">
-  </a> 
-   &emsp;
-  <a href="https://getbootstrap.com" target="_blank"> 
-    <img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-%23563D7C.svg?style=flat&logo=bootstrap&logoColor=white"/>
-  </a>
-  &emsp;
-  <a href="https://tailwindcss.com" target="_blank"> 
-    <img alt="Tailwind" src="https://img.shields.io/badge/Tailwind%20CSS-lightblue?style=flat&logo=tailwindcss&logoColor=blue"/>
-  </a>
-&emsp;
-</p>
+## What I can do for you
 
-### 👉 Backend Development
+- **Business websites:** fast landing pages that work well on phones
+- **Front ends:** React and Next.js interfaces built from Figma designs
+- **Full-stack apps:** web applications with Node.js and MongoDB
 
-<p align="left"> 
-  &emsp; 
-  <a href="https://nodejs.org/en" target="_blank"> 
-   <img alt="HTML" src="https://img.shields.io/badge/Nodejs-6DB33F.svg?logo=node.js&logoColor=white">
-  </a>   
-</p>
+## Tech stack
 
-### 👉 Databases & Cloud Hosting
+**Front end**<br>
+![TypeScript](https://img.shields.io/badge/TypeScript-5b3fa8?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-5b3fa8?style=flat-square&logo=javascript&logoColor=white)
+![React](https://img.shields.io/badge/React-5b3fa8?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-5b3fa8?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-5b3fa8?style=flat-square&logo=tailwindcss&logoColor=white)
 
-<p align="left">
-  &emsp;
-    <a href="https://www.mysql.com/"><img alt="MySQL" src="https://img.shields.io/badge/MySQL-gray?style=flat&logo=mysql&logoColor=white"></a>
-  &emsp;
-    <a href="https://www.mongodb.com/"><img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-green?style=flat&logo=mongodb&logoColor=darkgreen"></a>
- &emsp; 
-</p>
+**Back end**<br>
+![Node.js](https://img.shields.io/badge/Node.js-5b3fa8?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-5b3fa8?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-5b3fa8?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-5b3fa8?style=flat-square&logo=mysql&logoColor=white)
 
-### 👉 Frameworks
-<p align="left">
-
-&emsp;&ensp;![React](https://img.shields.io/badge/React-lightblue?style=flat&logo=react&logoColor=blue)
-&emsp;&ensp;![Next](https://img.shields.io/badge/Nextjs-gray?style=flat&logo=next.js&logoColor=white)
-</p>
-
-
-### 👉Web Designing
-<p align="left">
-  &emsp;  
-   <a href="https://www.figma.com" target="_blank"> 
-    <img alt="Figma" src="https://img.shields.io/badge/Figma-white?style=flat&logo=figma&logoColor=darkred"/>
- </p>
-
-### 👉 Software & Tools
-
-<p>
-  &emsp;
-    <a href="https://www.postman.com/"><img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white"></a>
-   &emsp;
-    <a href="https://www.thunderclient.com/"><img alt="Thunder CLient" src="https://img.shields.io/badge/Thunder%20Client-purple?style=flat&logo=thunderclient&logoColor=white"></a>
-  &emsp;
-    <a href="https://git-scm.com/"><img alt="Git" src="https://img.shields.io/badge/Git%20-%23F05033.svg?logo=git&logoColor=white"></a>
-  &emsp;
-    <a href="https://code.visualstudio.com/"><img alt="Visual Studio Code" src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?logo=visual-studio-code&logoColor=white"></a>
- &emsp; 
-</p>
-
-<br/>
-
-## 🔥 Streak Stats
-
-<p align="center"><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=malikrizwan177" alt="malikrizwan177" /></p>
-
-## 📊 Github Stats
-
-
-  <br/>
-  <p align="center">
-    <a href="https://github.com/malikrizwan177"><img align="center" src="https://github-readme-stats.vercel.app/api?username=malikrizwan177&show_icons=true&locale=en" alt="malikrizwan177" height="192px"/></a>
-	</p>
-	<p  align="center">
-	  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=malikrizwan177&show_icons=true&locale=en&layout=compact" alt="malikrizwan177" height="192px"/>
-	</p>
-  <br/>
-  <b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.
-  </p>
-  <br/>
-
-<b>⚡ Recent GitHub Activity</b>
-  <br/>
-	<a href="https://github.com/malikrizwan177"><img alt="Rizwan's Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=malikrizwan177&custom_title=Rizwan's%20Contribution%20Graph&theme=react-dark" /></a>
-  <br/>
-
-<br/>
-
-## Let's Connect
-
-<p align="center">
-	<a href="https://github.com/malikrizwan177"><img src="https://img.icons8.com/bubbles/50/000000/github.png" alt="GitHub"/></a>
-	<a href="https://www.linkedin.com/in/rizwan-malik-281888283/"><img src="https://img.icons8.com/bubbles/50/000000/linkedin.png" alt="LinkedIn"/></a>
-	<a href="mailto:malik.rizwan177@gmail.com"><img src="https://img.icons8.com/bubbles/50/000000/gmail.png" alt="Gmail"/></a>
-  <a href="https://resume-5-nextjs.vercel.app/"><img src="https://img.icons8.com/bubbles/50/000000/web.png" alt="Website"/></a>
-	
-</p>
+**Tools**<br>
+![Git](https://img.shields.io/badge/Git-5b3fa8?style=flat-square&logo=git&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-5b3fa8?style=flat-square&logo=figma&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-5b3fa8?style=flat-square&logo=postman&logoColor=white)
