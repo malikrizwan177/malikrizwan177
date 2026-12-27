@@ -4,7 +4,7 @@ I build fast, responsive web applications, with 2 years of hands-on experience a
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-5b3fa8?style=for-the-badge)](https://resume-5-nextjs.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-5b3fa8?style=for-the-badge)](https://www.linkedin.com/in/rizwan-malik-281888283/)
-[![Email](https://img.shields.io/badge/Email-5b3fa8?style=for-the-badge)](mailto:malik.rizwan177@gmail.com)
+[![Email](https://img.shields.io/badge/Email-5b3fa8?style=for-the-badge)](mailto:malik.rizwan1777@gmail.com)
 
 ## Selected work
 
